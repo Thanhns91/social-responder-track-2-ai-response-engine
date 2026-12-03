@@ -1,0 +1,541 @@
+﻿film_id,title,content_type,genre,subgenre,language,origin_country,age_rating,release_at,runtime_minutes,synopsis,access_tier,status
+FILM001,Frost & Glow,series,Hoạt hình,Phiêu lưu,vi,Việt Nam,P,2026-09-24 00:00:00,,Hành trình vượt băng giá của những người bạn nhỏ.,CINE,available
+FILM002,Chuyến Xe Cuối,movie,Tâm lý,Bí ẩn,vi,Việt Nam,T13,2026-07-26 05:38:09,80.0,Chuyến xe đêm và những hành khách mang bí mật.,PLUS,available
+FILM003,Thành Phố Không Ngủ,series,Hành động,Tội phạm,vi,Việt Nam,P,2026-09-20 23:15:25,,Một cuộc điều tra xuyên đêm giữa lòng đô thị.,PLUS,available
+FILM004,Nhật Ký Mùa Hạ,series,Tình cảm,Tuổi trẻ,vi,Quốc tế,P,2026-10-05 10:24:08,,Những bức thư mùa hè gắn kết tình bạn.,FREE,available
+FILM005,Cửa Sổ Tháng Mười,movie,Tình cảm,Gia đình,vi,Việt Nam,T16,2026-08-29 22:50:22,105.0,Một cuộc đoàn tụ bất ngờ trong mùa thu.,FREE,available
+FILM006,Vệt Sao Xa,series,Khoa học viễn tưởng,Phiêu lưu,vi,Việt Nam,T16,2026-09-30 03:08:04,,Đội thám hiểm tìm tín hiệu từ hành tinh lạ.,CINE,available
+FILM007,Bên Kia Khu Rừng,movie,Kinh dị,Sinh tồn,vi,Việt Nam,T13,2026-09-27 08:26:03,104.0,Một nhóm bạn lạc trong khu rừng mất tín hiệu.,PLUS,available
+FILM008,Tiệm Bánh Ban Mai,series,Hài,Đời thường,vi,Quốc tế,P,2026-07-19 19:06:36,,Tiệm bánh nhỏ và những câu chuyện lớn.,CINE,available
+FILM009,Mã Số 17,series,Bí ẩn,Trinh thám,vi,Việt Nam,T13,2026-09-11 23:42:25,,Một lập trình viên phát hiện chuỗi tin nhắn kỳ lạ.,FREE,available
+FILM010,Biển Gọi,movie,Tài liệu,Thiên nhiên,vi,Việt Nam,K,2026-09-19 13:06:20,81.0,Những người gìn giữ hệ sinh thái ven biển.,PREMIUM,available
+FILM011,Mùa Phố Cũ,movie,Chính kịch,Gia đình,vi,Việt Nam,P,2026-10-04 20:00:56,122.0,Hai thế hệ tìm lại ký ức trong con phố quen.,CINE,available
+FILM012,Giai Điệu Mưa,series,Âm nhạc,Tình cảm,vi,Quốc tế,T13,2026-09-04 04:43:24,,Nhóm nhạc trẻ trước buổi diễn quyết định.,FREE,available
+FILM013,Thư Viện Nửa Đêm,movie,Bí ẩn,Giả tưởng,vi,Việt Nam,K,2026-06-16 15:08:02,109.0,Một cuốn sách đưa độc giả vào điều không thể.,CINE,available
+FILM014,Bản Đồ Ánh Sáng,series,Phiêu lưu,Gia đình,vi,Việt Nam,T16,2026-07-24 19:58:04,,Hành trình tìm lại ngọn hải đăng cũ.,PLUS,available
+FILM015,Bầu Trời Lặng,movie,Chính kịch,Tâm lý,vi,Việt Nam,T13,2026-08-07 10:35:12,77.0,Một phi công học cách trở về với gia đình.,PLUS,available
+FILM016,Ngày Mai Có Nắng,movie,Hài,Gia đình,vi,Quốc tế,K,2026-06-26 02:45:26,96.0,Một gia đình bắt đầu lại từ quán cà phê.,PREMIUM,available
+FILM017,Đường Chân Trời,series,Hành động,Phiêu lưu,vi,Việt Nam,T13,2026-06-20 23:47:56,,Một chuyến vận chuyển bí mật vượt núi.,PLUS,available
+FILM018,Mảnh Ghép Xanh,movie,Tài liệu,Môi trường,vi,Việt Nam,K,2026-08-27 02:01:26,85.0,Người trẻ phục hồi những dòng sông.,PREMIUM,available
+FILM019,Nhà Ga Số Bảy,series,Bí ẩn,Trinh thám,vi,Việt Nam,T13,2026-09-22 03:13:02,,Vụ mất tích kéo dài qua nhiều tuyến tàu.,FREE,available
+FILM020,Hành Tinh Ngủ Quên,movie,Khoa học viễn tưởng,Gia đình,vi,Quốc tế,K,2026-07-04 08:01:05,115.0,Một cô bé liên lạc với trạm không gian.,PLUS,available
+FILM021,Tia Chớp Vàng,movie,Thể thao,Tuổi trẻ,vi,Việt Nam,T16,2026-07-26 20:47:49,92.0,Đội bóng học đường hướng tới trận chung kết.,CINE,available
+FILM022,Dòng Sông Ký Ức,series,Tâm lý,Gia đình,vi,Việt Nam,P,2026-06-24 20:26:31,,Tìm lại lịch sử gia đình từ bức ảnh cũ.,CINE,available
+FILM023,Nắng Sau Mưa,movie,Tình cảm,Tuổi trẻ,vi,Việt Nam,T16,2026-08-10 13:37:33,98.0,Một lời hứa trở lại sau nhiều năm.,PREMIUM,available
+FILM024,Bức Tranh Chưa Hoàn Thiện,series,Chính kịch,Nghệ thuật,vi,Quốc tế,P,2026-09-13 06:28:35,,Họa sĩ trẻ giải mã di sản của cha.,PLUS,available
+FILM025,Bản Tin 0 Giờ,movie,Hành động,Truyền thông,vi,Việt Nam,P,2026-09-05 00:25:44,77.0,Một phóng viên theo dấu nguồn tin bí ẩn.,FREE,available
+FILM026,Những Ngọn Đèn,movie,Tài liệu,Con người,vi,Việt Nam,T16,2026-07-28 20:20:03,120.0,Chân dung những người làm việc về đêm.,CINE,available
+FILM027,Mật Thư Dưới Mưa,series,Bí ẩn,Lịch sử,vi,Việt Nam,P,2026-08-09 06:08:12,,Bức thư cổ dẫn đến cuộc truy tìm.,CINE,available
+FILM028,Trạm Dừng Yên Bình,movie,Hài,Đời thường,vi,Quốc tế,P,2026-08-10 08:04:42,108.0,Một nhà nghỉ bên đường đầy tình người.,CINE,available
+FILM029,Bình Minh Trên Cát,movie,Phiêu lưu,Thiên nhiên,vi,Việt Nam,T16,2026-06-22 00:50:48,101.0,Hai chị em vượt miền cát tìm cha.,PLUS,available
+FILM030,Khoảnh Khắc Đầu Tiên,movie,Tình cảm,Gia đình,vi,Việt Nam,T16,2026-09-26 04:11:02,90.0,Cha mẹ trẻ học cách nuôi con.,PLUS,available
+FILM031,Mặt Trăng Trong Ly,series,Giả tưởng,Hài,vi,Việt Nam,T13,2026-07-28 13:49:40,,Quán nước nơi điều ước kỳ lạ xảy ra.,CINE,available
+FILM032,Phía Sau Cánh Cửa,movie,Kinh dị,Bí ẩn,vi,Quốc tế,K,2026-07-23 20:59:11,97.0,Một căn nhà cũ chứa bản ghi âm lạ.,PLUS,available
+FILM033,Vòng Tròn Thứ Hai,series,Tâm lý,Trinh thám,vi,Việt Nam,T13,2026-07-14 04:22:49,,Những nhân chứng nối lại vụ án cũ.,CINE,available
+FILM034,Hành Trình Hạt Mầm,movie,Hoạt hình,Gia đình,vi,Việt Nam,P,2026-06-10 20:55:19,110.0,Hạt mầm nhỏ tìm đường tới ánh mặt trời.,FREE,available
+FILM035,Cuộc Hẹn Sao Băng,movie,Tình cảm,Tuổi trẻ,vi,Việt Nam,T13,2026-07-12 20:44:28,100.0,Hai người xa lạ kết nối bằng thiên văn.,PLUS,available
+FILM036,Hẻm 24,series,Hài,Đời thường,vi,Quốc tế,P,2026-09-18 22:29:22,,Những cư dân cùng hẻm lập nhóm cứu trợ.,PLUS,available
+FILM037,Thành Trì Gió,movie,Giả tưởng,Phiêu lưu,vi,Việt Nam,T13,2026-08-03 01:23:52,104.0,Một thế giới nơi gió mang ký ức.,FREE,available
+FILM038,Vị Khách Thứ Chín,movie,Bí ẩn,Tâm lý,vi,Việt Nam,K,2026-08-17 06:21:29,103.0,Bữa tối bị gián đoạn bởi vị khách lạ.,CINE,available
+FILM039,Sắc Màu Quê Hương,movie,Tài liệu,Văn hóa,vi,Việt Nam,K,2026-09-28 07:03:10,95.0,Hành trình tìm nghề thủ công truyền thống.,PREMIUM,available
+FILM040,Lối Rẽ Ban Chiều,movie,Chính kịch,Gia đình,vi,Quốc tế,P,2026-06-26 06:04:55,76.0,Một bác sĩ thay đổi lựa chọn cuộc đời.,PLUS,available
+FILM041,Bức thư Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-29 19:00:00,110.0,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Bến Mây.,CINE,available
+FILM042,Bức thư Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-27 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Xóm Cát.,PREMIUM,available
+FILM043,Bức thư Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-31 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Phố Gốm.,CINE,available
+FILM044,Bức thư Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-21 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Đồi Chè.,FREE,available
+FILM045,Bức thư Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-07 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Làng Lụa.,FREE,available
+FILM046,Bức thư Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-12 19:00:00,99.0,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Bãi Sậy.,CINE,available
+FILM047,Bức thư Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-16 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Cồn Xanh.,PREMIUM,available
+FILM048,Bức thư Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-02 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Thung Mơ.,CINE,available
+FILM049,Bức thư Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-23 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Đảo Ngọc.,CINE,available
+FILM050,Bức thư Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-12 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Vườn Cau.,FREE,available
+FILM051,Bức thư Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-20 19:00:00,98.0,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Cửa Lạch.,CINE,available
+FILM052,Bức thư Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-12 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Bến Đá.,PLUS,available
+FILM053,Bức thư Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-01 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Dốc Gió.,CINE,available
+FILM054,Bức thư Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-27 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Rạch Dừa.,PLUS,available
+FILM055,Bức thư Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-24 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Đầm Sen.,PLUS,available
+FILM056,Bức thư Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-20 19:00:00,86.0,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Suối Bạc.,PLUS,available
+FILM057,Bức thư Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-07 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Xóm Chài.,CINE,available
+FILM058,Bức thư Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-30 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Đồi Thông.,PREMIUM,available
+FILM059,Bức thư Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-29 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Cồn Mận.,PLUS,available
+FILM060,Bức thư Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-21 19:00:00,,Một lá thư chưa gửi đưa hai chị em về thăm gia đình ở Vịnh Trăng.,CINE,available
+FILM061,Lời hẹn Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-11 19:00:00,81.0,Một người lái đò tìm lại người bạn năm xưa tại Bến Mây.,CINE,available
+FILM062,Lời hẹn Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-19 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Xóm Cát.,PLUS,available
+FILM063,Lời hẹn Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-07 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Phố Gốm.,CINE,available
+FILM064,Lời hẹn Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-24 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Đồi Chè.,CINE,available
+FILM065,Lời hẹn Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-01 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Làng Lụa.,FREE,available
+FILM066,Lời hẹn Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-29 19:00:00,90.0,Một người lái đò tìm lại người bạn năm xưa tại Bãi Sậy.,PREMIUM,available
+FILM067,Lời hẹn Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-07 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Cồn Xanh.,PREMIUM,available
+FILM068,Lời hẹn Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-30 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Thung Mơ.,PLUS,available
+FILM069,Lời hẹn Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-05 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Đảo Ngọc.,PREMIUM,available
+FILM070,Lời hẹn Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-15 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Vườn Cau.,CINE,available
+FILM071,Lời hẹn Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-29 19:00:00,116.0,Một người lái đò tìm lại người bạn năm xưa tại Cửa Lạch.,PLUS,available
+FILM072,Lời hẹn Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-24 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Bến Đá.,FREE,available
+FILM073,Lời hẹn Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-08 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Dốc Gió.,CINE,available
+FILM074,Lời hẹn Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-17 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Rạch Dừa.,FREE,available
+FILM075,Lời hẹn Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-16 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Đầm Sen.,FREE,available
+FILM076,Lời hẹn Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-10 19:00:00,90.0,Một người lái đò tìm lại người bạn năm xưa tại Suối Bạc.,PLUS,available
+FILM077,Lời hẹn Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-04 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Xóm Chài.,CINE,available
+FILM078,Lời hẹn Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-18 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Đồi Thông.,FREE,available
+FILM079,Lời hẹn Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-20 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Cồn Mận.,PREMIUM,available
+FILM080,Lời hẹn Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-02 19:00:00,,Một người lái đò tìm lại người bạn năm xưa tại Vịnh Trăng.,FREE,available
+FILM081,Mùa nước Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-09 19:00:00,77.0,Người dân dựng lại sân trường sau mùa nước lớn ở Bến Mây.,PLUS,available
+FILM082,Mùa nước Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-29 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Xóm Cát.,PREMIUM,available
+FILM083,Mùa nước Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-29 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Phố Gốm.,FREE,available
+FILM084,Mùa nước Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-16 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Đồi Chè.,CINE,available
+FILM085,Mùa nước Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-02 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Làng Lụa.,CINE,available
+FILM086,Mùa nước Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-16 19:00:00,91.0,Người dân dựng lại sân trường sau mùa nước lớn ở Bãi Sậy.,PLUS,available
+FILM087,Mùa nước Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-27 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Cồn Xanh.,FREE,available
+FILM088,Mùa nước Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-02 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Thung Mơ.,PREMIUM,available
+FILM089,Mùa nước Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-16 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Đảo Ngọc.,FREE,available
+FILM090,Mùa nước Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-09 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Vườn Cau.,PREMIUM,available
+FILM091,Mùa nước Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-30 19:00:00,82.0,Người dân dựng lại sân trường sau mùa nước lớn ở Cửa Lạch.,CINE,available
+FILM092,Mùa nước Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-18 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Bến Đá.,PLUS,available
+FILM093,Mùa nước Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-21 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Dốc Gió.,PLUS,available
+FILM094,Mùa nước Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-19 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Rạch Dừa.,PREMIUM,available
+FILM095,Mùa nước Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-05 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Đầm Sen.,CINE,available
+FILM096,Mùa nước Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-19 19:00:00,111.0,Người dân dựng lại sân trường sau mùa nước lớn ở Suối Bạc.,PLUS,available
+FILM097,Mùa nước Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-16 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Xóm Chài.,CINE,available
+FILM098,Mùa nước Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-30 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Đồi Thông.,PREMIUM,available
+FILM099,Mùa nước Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-29 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Cồn Mận.,CINE,available
+FILM100,Mùa nước Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-07 19:00:00,,Người dân dựng lại sân trường sau mùa nước lớn ở Vịnh Trăng.,PLUS,available
+FILM101,Tiệm may Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-20 19:00:00,90.0,Một thợ may trẻ xin tiếp quản tiệm của bà tại Bến Mây.,PREMIUM,available
+FILM102,Tiệm may Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-27 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Xóm Cát.,PREMIUM,available
+FILM103,Tiệm may Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-20 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Phố Gốm.,CINE,available
+FILM104,Tiệm may Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-03 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Đồi Chè.,FREE,available
+FILM105,Tiệm may Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-28 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Làng Lụa.,PLUS,available
+FILM106,Tiệm may Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-02 19:00:00,115.0,Một thợ may trẻ xin tiếp quản tiệm của bà tại Bãi Sậy.,PREMIUM,available
+FILM107,Tiệm may Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-19 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Cồn Xanh.,PREMIUM,available
+FILM108,Tiệm may Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-06 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Thung Mơ.,CINE,available
+FILM109,Tiệm may Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-27 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Đảo Ngọc.,PREMIUM,available
+FILM110,Tiệm may Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-02 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Vườn Cau.,PLUS,available
+FILM111,Tiệm may Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-12 19:00:00,86.0,Một thợ may trẻ xin tiếp quản tiệm của bà tại Cửa Lạch.,PLUS,available
+FILM112,Tiệm may Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-01 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Bến Đá.,PREMIUM,available
+FILM113,Tiệm may Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-20 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Dốc Gió.,PLUS,available
+FILM114,Tiệm may Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-11 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Rạch Dừa.,PLUS,available
+FILM115,Tiệm may Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-21 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Đầm Sen.,CINE,available
+FILM116,Tiệm may Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-01 19:00:00,108.0,Một thợ may trẻ xin tiếp quản tiệm của bà tại Suối Bạc.,PLUS,available
+FILM117,Tiệm may Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-06 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Xóm Chài.,CINE,available
+FILM118,Tiệm may Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-20 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Đồi Thông.,PREMIUM,available
+FILM119,Tiệm may Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-15 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Cồn Mận.,PLUS,available
+FILM120,Tiệm may Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-08 19:00:00,,Một thợ may trẻ xin tiếp quản tiệm của bà tại Vịnh Trăng.,CINE,available
+FILM121,Hộp nhạc Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-19 19:00:00,100.0,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Bến Mây.,FREE,available
+FILM122,Hộp nhạc Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-23 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Xóm Cát.,FREE,available
+FILM123,Hộp nhạc Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-30 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Phố Gốm.,PREMIUM,available
+FILM124,Hộp nhạc Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-17 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Đồi Chè.,PREMIUM,available
+FILM125,Hộp nhạc Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-06 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Làng Lụa.,PLUS,available
+FILM126,Hộp nhạc Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-13 19:00:00,79.0,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Bãi Sậy.,PREMIUM,available
+FILM127,Hộp nhạc Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-19 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Cồn Xanh.,PREMIUM,available
+FILM128,Hộp nhạc Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-09 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Thung Mơ.,FREE,available
+FILM129,Hộp nhạc Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-25 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Đảo Ngọc.,CINE,available
+FILM130,Hộp nhạc Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-14 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Vườn Cau.,PREMIUM,available
+FILM131,Hộp nhạc Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-05 19:00:00,103.0,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Cửa Lạch.,FREE,available
+FILM132,Hộp nhạc Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-20 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Bến Đá.,CINE,available
+FILM133,Hộp nhạc Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-25 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Dốc Gió.,PLUS,available
+FILM134,Hộp nhạc Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-27 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Rạch Dừa.,PLUS,available
+FILM135,Hộp nhạc Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-31 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Đầm Sen.,CINE,available
+FILM136,Hộp nhạc Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-09 19:00:00,97.0,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Suối Bạc.,FREE,available
+FILM137,Hộp nhạc Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-16 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Xóm Chài.,PREMIUM,available
+FILM138,Hộp nhạc Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-17 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Đồi Thông.,PREMIUM,available
+FILM139,Hộp nhạc Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-22 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Cồn Mận.,CINE,available
+FILM140,Hộp nhạc Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-12 19:00:00,,Nhóm học sinh sửa chiếc hộp nhạc cuối cùng của nghệ nhân ở Vịnh Trăng.,PLUS,available
+FILM141,Bí mật Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-17 19:00:00,115.0,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Bến Mây.,CINE,available
+FILM142,Bí mật Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-17 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Xóm Cát.,PREMIUM,available
+FILM143,Bí mật Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-02 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Phố Gốm.,FREE,available
+FILM144,Bí mật Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-08 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Đồi Chè.,PREMIUM,available
+FILM145,Bí mật Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-06 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Làng Lụa.,FREE,available
+FILM146,Bí mật Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-22 19:00:00,92.0,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Bãi Sậy.,FREE,available
+FILM147,Bí mật Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-08 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Cồn Xanh.,FREE,available
+FILM148,Bí mật Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-15 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Thung Mơ.,FREE,available
+FILM149,Bí mật Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-15 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Đảo Ngọc.,PLUS,available
+FILM150,Bí mật Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-20 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Vườn Cau.,PLUS,available
+FILM151,Bí mật Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-04 19:00:00,105.0,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Cửa Lạch.,FREE,available
+FILM152,Bí mật Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-01 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Bến Đá.,PLUS,available
+FILM153,Bí mật Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-28 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Dốc Gió.,FREE,available
+FILM154,Bí mật Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-29 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Rạch Dừa.,FREE,available
+FILM155,Bí mật Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-03 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Đầm Sen.,PREMIUM,available
+FILM156,Bí mật Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-30 19:00:00,115.0,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Suối Bạc.,PLUS,available
+FILM157,Bí mật Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-23 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Xóm Chài.,FREE,available
+FILM158,Bí mật Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-30 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Đồi Thông.,PLUS,available
+FILM159,Bí mật Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-29 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Cồn Mận.,PREMIUM,available
+FILM160,Bí mật Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-06 19:00:00,,Người thủ thư lần theo dấu vết của một cuốn sổ thất lạc tại Vịnh Trăng.,CINE,available
+FILM161,Chuyến xe Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-28 19:00:00,80.0,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Bến Mây.,CINE,available
+FILM162,Chuyến xe Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-05 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Xóm Cát.,PREMIUM,available
+FILM163,Chuyến xe Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-27 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Phố Gốm.,FREE,available
+FILM164,Chuyến xe Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-21 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Đồi Chè.,CINE,available
+FILM165,Chuyến xe Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-08 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Làng Lụa.,FREE,available
+FILM166,Chuyến xe Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-21 19:00:00,106.0,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Bãi Sậy.,PLUS,available
+FILM167,Chuyến xe Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-04 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Cồn Xanh.,CINE,available
+FILM168,Chuyến xe Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-15 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Thung Mơ.,CINE,available
+FILM169,Chuyến xe Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-20 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Đảo Ngọc.,PREMIUM,available
+FILM170,Chuyến xe Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-06 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Vườn Cau.,PLUS,available
+FILM171,Chuyến xe Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-31 19:00:00,83.0,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Cửa Lạch.,CINE,available
+FILM172,Chuyến xe Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-04 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Bến Đá.,CINE,available
+FILM173,Chuyến xe Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-02 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Dốc Gió.,CINE,available
+FILM174,Chuyến xe Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-03 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Rạch Dừa.,CINE,available
+FILM175,Chuyến xe Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-07 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Đầm Sen.,PREMIUM,available
+FILM176,Chuyến xe Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-17 19:00:00,95.0,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Suối Bạc.,CINE,available
+FILM177,Chuyến xe Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-18 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Xóm Chài.,FREE,available
+FILM178,Chuyến xe Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-12 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Đồi Thông.,CINE,available
+FILM179,Chuyến xe Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-07 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Cồn Mận.,CINE,available
+FILM180,Chuyến xe Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-08 19:00:00,,Chuyến xe buýt sắp ngừng hoạt động nối những người hàng xóm ở Vịnh Trăng.,PLUS,available
+FILM181,Ánh đèn Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-31 19:00:00,94.0,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Bến Mây.,PREMIUM,available
+FILM182,Ánh đèn Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-26 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Xóm Cát.,FREE,available
+FILM183,Ánh đèn Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-28 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Phố Gốm.,PREMIUM,available
+FILM184,Ánh đèn Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-08 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Đồi Chè.,PLUS,available
+FILM185,Ánh đèn Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-24 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Làng Lụa.,CINE,available
+FILM186,Ánh đèn Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-27 19:00:00,93.0,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Bãi Sậy.,CINE,available
+FILM187,Ánh đèn Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-04 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Cồn Xanh.,PLUS,available
+FILM188,Ánh đèn Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-27 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Thung Mơ.,PREMIUM,available
+FILM189,Ánh đèn Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-28 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Đảo Ngọc.,FREE,available
+FILM190,Ánh đèn Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-15 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Vườn Cau.,PLUS,available
+FILM191,Ánh đèn Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-30 19:00:00,118.0,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Cửa Lạch.,PLUS,available
+FILM192,Ánh đèn Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-04 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Bến Đá.,FREE,available
+FILM193,Ánh đèn Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-04 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Dốc Gió.,FREE,available
+FILM194,Ánh đèn Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-29 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Rạch Dừa.,CINE,available
+FILM195,Ánh đèn Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-17 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Đầm Sen.,FREE,available
+FILM196,Ánh đèn Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-05 19:00:00,102.0,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Suối Bạc.,PREMIUM,available
+FILM197,Ánh đèn Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-02 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Xóm Chài.,PLUS,available
+FILM198,Ánh đèn Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-24 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Đồi Thông.,FREE,available
+FILM199,Ánh đèn Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-10 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Cồn Mận.,FREE,available
+FILM200,Ánh đèn Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-25 19:00:00,,Đội thợ điện chạy đua để kịp buổi diễn đầu mùa ở Vịnh Trăng.,PREMIUM,available
+FILM201,Cuộn phim Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-26 19:00:00,80.0,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Bến Mây.,PREMIUM,available
+FILM202,Cuộn phim Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-28 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Xóm Cát.,FREE,available
+FILM203,Cuộn phim Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-19 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Phố Gốm.,FREE,available
+FILM204,Cuộn phim Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-30 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Đồi Chè.,PLUS,available
+FILM205,Cuộn phim Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-24 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Làng Lụa.,CINE,available
+FILM206,Cuộn phim Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-16 19:00:00,79.0,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Bãi Sậy.,FREE,available
+FILM207,Cuộn phim Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-10 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Cồn Xanh.,PLUS,available
+FILM208,Cuộn phim Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-25 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Thung Mơ.,PREMIUM,available
+FILM209,Cuộn phim Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-31 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Đảo Ngọc.,PREMIUM,available
+FILM210,Cuộn phim Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-30 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Vườn Cau.,PREMIUM,available
+FILM211,Cuộn phim Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-28 19:00:00,92.0,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Cửa Lạch.,CINE,available
+FILM212,Cuộn phim Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-16 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Bến Đá.,PREMIUM,available
+FILM213,Cuộn phim Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-19 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Dốc Gió.,PREMIUM,available
+FILM214,Cuộn phim Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-30 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Rạch Dừa.,CINE,available
+FILM215,Cuộn phim Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-10 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Đầm Sen.,PLUS,available
+FILM216,Cuộn phim Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-04 19:00:00,111.0,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Suối Bạc.,PLUS,available
+FILM217,Cuộn phim Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-01 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Xóm Chài.,PLUS,available
+FILM218,Cuộn phim Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-09 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Đồi Thông.,CINE,available
+FILM219,Cuộn phim Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-03 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Cồn Mận.,PLUS,available
+FILM220,Cuộn phim Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-01 19:00:00,,Một cuộn phim tài liệu cũ tái hiện cuộc sống ở Vịnh Trăng.,PLUS,available
+FILM221,Nhật ký Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-30 19:00:00,97.0,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Bến Mây.,CINE,available
+FILM222,Nhật ký Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-17 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Xóm Cát.,PREMIUM,available
+FILM223,Nhật ký Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-15 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Phố Gốm.,PREMIUM,available
+FILM224,Nhật ký Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-26 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Đồi Chè.,FREE,available
+FILM225,Nhật ký Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-02 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Làng Lụa.,CINE,available
+FILM226,Nhật ký Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-02 19:00:00,114.0,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Bãi Sậy.,CINE,available
+FILM227,Nhật ký Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-10 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Cồn Xanh.,PREMIUM,available
+FILM228,Nhật ký Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-26 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Thung Mơ.,CINE,available
+FILM229,Nhật ký Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-04 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Đảo Ngọc.,FREE,available
+FILM230,Nhật ký Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-04 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Vườn Cau.,PREMIUM,available
+FILM231,Nhật ký Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-20 19:00:00,112.0,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Cửa Lạch.,PLUS,available
+FILM232,Nhật ký Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-12 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Bến Đá.,FREE,available
+FILM233,Nhật ký Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-03 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Dốc Gió.,PLUS,available
+FILM234,Nhật ký Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-18 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Rạch Dừa.,PREMIUM,available
+FILM235,Nhật ký Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-04 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Đầm Sen.,PREMIUM,available
+FILM236,Nhật ký Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-05 19:00:00,98.0,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Suối Bạc.,PREMIUM,available
+FILM237,Nhật ký Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-29 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Xóm Chài.,CINE,available
+FILM238,Nhật ký Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-19 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Đồi Thông.,FREE,available
+FILM239,Nhật ký Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-08 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Cồn Mận.,PREMIUM,available
+FILM240,Nhật ký Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-16 19:00:00,,Cuốn nhật ký của mẹ dẫn cô bé qua các ngõ nhỏ tại Vịnh Trăng.,PREMIUM,available
+FILM241,Bản nhạc Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-31 19:00:00,94.0,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Bến Mây.,PREMIUM,available
+FILM242,Bản nhạc Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-31 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Xóm Cát.,CINE,available
+FILM243,Bản nhạc Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-15 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Phố Gốm.,PREMIUM,available
+FILM244,Bản nhạc Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-01 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Đồi Chè.,CINE,available
+FILM245,Bản nhạc Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-23 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Làng Lụa.,FREE,available
+FILM246,Bản nhạc Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-15 19:00:00,101.0,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Bãi Sậy.,CINE,available
+FILM247,Bản nhạc Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-03 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Cồn Xanh.,FREE,available
+FILM248,Bản nhạc Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-01 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Thung Mơ.,CINE,available
+FILM249,Bản nhạc Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-03 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Đảo Ngọc.,FREE,available
+FILM250,Bản nhạc Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-30 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Vườn Cau.,PLUS,available
+FILM251,Bản nhạc Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-02 19:00:00,106.0,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Cửa Lạch.,FREE,available
+FILM252,Bản nhạc Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-27 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Bến Đá.,FREE,available
+FILM253,Bản nhạc Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-16 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Dốc Gió.,FREE,available
+FILM254,Bản nhạc Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-03 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Rạch Dừa.,PREMIUM,available
+FILM255,Bản nhạc Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-26 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Đầm Sen.,PLUS,available
+FILM256,Bản nhạc Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-01 19:00:00,78.0,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Suối Bạc.,PREMIUM,available
+FILM257,Bản nhạc Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-04 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Xóm Chài.,PLUS,available
+FILM258,Bản nhạc Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-18 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Đồi Thông.,PLUS,available
+FILM259,Bản nhạc Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-31 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Cồn Mận.,FREE,available
+FILM260,Bản nhạc Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-20 19:00:00,,Một nhạc công trở lại tìm người viết ca khúc đầu tay ở Vịnh Trăng.,CINE,available
+FILM261,Chiếc cầu Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-21 19:00:00,118.0,Hai làng cùng góp sức sửa cây cầu tại Bến Mây.,PLUS,available
+FILM262,Chiếc cầu Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-04 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Xóm Cát.,PLUS,available
+FILM263,Chiếc cầu Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-24 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Phố Gốm.,PREMIUM,available
+FILM264,Chiếc cầu Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-18 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Đồi Chè.,PREMIUM,available
+FILM265,Chiếc cầu Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-01 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Làng Lụa.,PLUS,available
+FILM266,Chiếc cầu Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-21 19:00:00,93.0,Hai làng cùng góp sức sửa cây cầu tại Bãi Sậy.,PLUS,available
+FILM267,Chiếc cầu Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-16 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Cồn Xanh.,PREMIUM,available
+FILM268,Chiếc cầu Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-01 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Thung Mơ.,PLUS,available
+FILM269,Chiếc cầu Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-18 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Đảo Ngọc.,CINE,available
+FILM270,Chiếc cầu Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-03 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Vườn Cau.,PREMIUM,available
+FILM271,Chiếc cầu Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-14 19:00:00,90.0,Hai làng cùng góp sức sửa cây cầu tại Cửa Lạch.,FREE,available
+FILM272,Chiếc cầu Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-25 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Bến Đá.,PLUS,available
+FILM273,Chiếc cầu Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-13 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Dốc Gió.,PLUS,available
+FILM274,Chiếc cầu Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-27 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Rạch Dừa.,PLUS,available
+FILM275,Chiếc cầu Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-06 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Đầm Sen.,PREMIUM,available
+FILM276,Chiếc cầu Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-10 19:00:00,89.0,Hai làng cùng góp sức sửa cây cầu tại Suối Bạc.,FREE,available
+FILM277,Chiếc cầu Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-01 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Xóm Chài.,PREMIUM,available
+FILM278,Chiếc cầu Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-01 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Đồi Thông.,PREMIUM,available
+FILM279,Chiếc cầu Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-02 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Cồn Mận.,FREE,available
+FILM280,Chiếc cầu Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-23 19:00:00,,Hai làng cùng góp sức sửa cây cầu tại Vịnh Trăng.,FREE,available
+FILM281,Cuộc hẹn Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-24 19:00:00,85.0,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Bến Mây.",CINE,available
+FILM282,Cuộc hẹn Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-06 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Xóm Cát.",FREE,available
+FILM283,Cuộc hẹn Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-20 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Phố Gốm.",PLUS,available
+FILM284,Cuộc hẹn Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-16 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Đồi Chè.",CINE,available
+FILM285,Cuộc hẹn Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-26 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Làng Lụa.",FREE,available
+FILM286,Cuộc hẹn Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-25 19:00:00,82.0,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Bãi Sậy.",CINE,available
+FILM287,Cuộc hẹn Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-11 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Cồn Xanh.",FREE,available
+FILM288,Cuộc hẹn Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-03 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Thung Mơ.",FREE,available
+FILM289,Cuộc hẹn Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-20 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Đảo Ngọc.",FREE,available
+FILM290,Cuộc hẹn Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-10 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Vườn Cau.",FREE,available
+FILM291,Cuộc hẹn Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-31 19:00:00,108.0,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Cửa Lạch.",PREMIUM,available
+FILM292,Cuộc hẹn Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-07 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Bến Đá.",FREE,available
+FILM293,Cuộc hẹn Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-12 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Dốc Gió.",FREE,available
+FILM294,Cuộc hẹn Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-13 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Rạch Dừa.",CINE,available
+FILM295,Cuộc hẹn Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-22 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Đầm Sen.",PLUS,available
+FILM296,Cuộc hẹn Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-16 19:00:00,81.0,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Suối Bạc.",PREMIUM,available
+FILM297,Cuộc hẹn Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-21 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Xóm Chài.",FREE,available
+FILM298,Cuộc hẹn Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-02 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Đồi Thông.",PREMIUM,available
+FILM299,Cuộc hẹn Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-04 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Cồn Mận.",PLUS,available
+FILM300,Cuộc hẹn Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-07 19:00:00,,"Sau nhiều năm xa cách, nhóm bạn học hẹn gặp tại Vịnh Trăng.",PREMIUM,available
+FILM301,Cánh diều Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-07 19:00:00,83.0,Một cuộc thi thả diều giúp hai anh em làm hòa ở Bến Mây.,CINE,available
+FILM302,Cánh diều Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-20 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Xóm Cát.,PREMIUM,available
+FILM303,Cánh diều Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-21 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Phố Gốm.,PLUS,available
+FILM304,Cánh diều Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-24 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Đồi Chè.,PREMIUM,available
+FILM305,Cánh diều Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-22 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Làng Lụa.,PLUS,available
+FILM306,Cánh diều Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-12 19:00:00,108.0,Một cuộc thi thả diều giúp hai anh em làm hòa ở Bãi Sậy.,FREE,available
+FILM307,Cánh diều Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-20 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Cồn Xanh.,CINE,available
+FILM308,Cánh diều Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-21 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Thung Mơ.,PLUS,available
+FILM309,Cánh diều Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-21 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Đảo Ngọc.,FREE,available
+FILM310,Cánh diều Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-22 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Vườn Cau.,PLUS,available
+FILM311,Cánh diều Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-30 19:00:00,107.0,Một cuộc thi thả diều giúp hai anh em làm hòa ở Cửa Lạch.,PREMIUM,available
+FILM312,Cánh diều Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-15 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Bến Đá.,PLUS,available
+FILM313,Cánh diều Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-10 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Dốc Gió.,CINE,available
+FILM314,Cánh diều Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-06 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Rạch Dừa.,PREMIUM,available
+FILM315,Cánh diều Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-13 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Đầm Sen.,PREMIUM,available
+FILM316,Cánh diều Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-13 19:00:00,85.0,Một cuộc thi thả diều giúp hai anh em làm hòa ở Suối Bạc.,PLUS,available
+FILM317,Cánh diều Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-12 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Xóm Chài.,PREMIUM,available
+FILM318,Cánh diều Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-18 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Đồi Thông.,PLUS,available
+FILM319,Cánh diều Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-30 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Cồn Mận.,PREMIUM,available
+FILM320,Cánh diều Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-22 19:00:00,,Một cuộc thi thả diều giúp hai anh em làm hòa ở Vịnh Trăng.,PREMIUM,available
+FILM321,Quán nhỏ Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-15 19:00:00,80.0,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Bến Mây.,FREE,available
+FILM322,Quán nhỏ Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-31 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Xóm Cát.,PLUS,available
+FILM323,Quán nhỏ Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-08 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Phố Gốm.,CINE,available
+FILM324,Quán nhỏ Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-12 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Đồi Chè.,CINE,available
+FILM325,Quán nhỏ Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-13 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Làng Lụa.,PLUS,available
+FILM326,Quán nhỏ Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-18 19:00:00,114.0,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Bãi Sậy.,CINE,available
+FILM327,Quán nhỏ Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-14 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Cồn Xanh.,PLUS,available
+FILM328,Quán nhỏ Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-11 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Thung Mơ.,PLUS,available
+FILM329,Quán nhỏ Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-21 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Đảo Ngọc.,PLUS,available
+FILM330,Quán nhỏ Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-21 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Vườn Cau.,CINE,available
+FILM331,Quán nhỏ Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-06 19:00:00,107.0,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Cửa Lạch.,CINE,available
+FILM332,Quán nhỏ Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-01 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Bến Đá.,PLUS,available
+FILM333,Quán nhỏ Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-07 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Dốc Gió.,PLUS,available
+FILM334,Quán nhỏ Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-22 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Rạch Dừa.,PREMIUM,available
+FILM335,Quán nhỏ Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-23 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Đầm Sen.,PREMIUM,available
+FILM336,Quán nhỏ Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-23 19:00:00,81.0,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Suối Bạc.,PREMIUM,available
+FILM337,Quán nhỏ Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-26 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Xóm Chài.,PLUS,available
+FILM338,Quán nhỏ Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-06 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Đồi Thông.,PLUS,available
+FILM339,Quán nhỏ Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-28 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Cồn Mận.,PLUS,available
+FILM340,Quán nhỏ Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-20 19:00:00,,Người đầu bếp trẻ tìm lại công thức của quán ăn gia đình ở Vịnh Trăng.,CINE,available
+FILM341,Bức ảnh Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-20 19:00:00,111.0,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Bến Mây.,CINE,available
+FILM342,Bức ảnh Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-31 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Xóm Cát.,PLUS,available
+FILM343,Bức ảnh Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-25 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Phố Gốm.,PREMIUM,available
+FILM344,Bức ảnh Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-04 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Đồi Chè.,PLUS,available
+FILM345,Bức ảnh Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-21 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Làng Lụa.,PLUS,available
+FILM346,Bức ảnh Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-06 19:00:00,102.0,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Bãi Sậy.,PLUS,available
+FILM347,Bức ảnh Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-11 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Cồn Xanh.,PREMIUM,available
+FILM348,Bức ảnh Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-09 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Thung Mơ.,FREE,available
+FILM349,Bức ảnh Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-06 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Đảo Ngọc.,PLUS,available
+FILM350,Bức ảnh Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-20 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Vườn Cau.,PLUS,available
+FILM351,Bức ảnh Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-19 19:00:00,89.0,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Cửa Lạch.,PLUS,available
+FILM352,Bức ảnh Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-16 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Bến Đá.,FREE,available
+FILM353,Bức ảnh Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-29 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Dốc Gió.,PREMIUM,available
+FILM354,Bức ảnh Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-22 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Rạch Dừa.,CINE,available
+FILM355,Bức ảnh Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-13 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Đầm Sen.,FREE,available
+FILM356,Bức ảnh Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-01 19:00:00,107.0,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Suối Bạc.,PLUS,available
+FILM357,Bức ảnh Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-04 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Xóm Chài.,PLUS,available
+FILM358,Bức ảnh Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-01 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Đồi Thông.,CINE,available
+FILM359,Bức ảnh Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-11 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Cồn Mận.,PLUS,available
+FILM360,Bức ảnh Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-13 19:00:00,,Một bức ảnh cũ giúp người đưa thư tìm đúng địa chỉ ở Vịnh Trăng.,CINE,available
+FILM361,Người thợ Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-04 19:00:00,105.0,Cô thợ mộc mở lớp học nghề đầu tiên tại Bến Mây.,FREE,available
+FILM362,Người thợ Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-03 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Xóm Cát.,FREE,available
+FILM363,Người thợ Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-15 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Phố Gốm.,FREE,available
+FILM364,Người thợ Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-12 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Đồi Chè.,PLUS,available
+FILM365,Người thợ Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-10 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Làng Lụa.,PREMIUM,available
+FILM366,Người thợ Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-08 19:00:00,85.0,Cô thợ mộc mở lớp học nghề đầu tiên tại Bãi Sậy.,FREE,available
+FILM367,Người thợ Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-08 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Cồn Xanh.,FREE,available
+FILM368,Người thợ Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-14 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Thung Mơ.,CINE,available
+FILM369,Người thợ Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-14 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Đảo Ngọc.,CINE,available
+FILM370,Người thợ Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-15 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Vườn Cau.,PREMIUM,available
+FILM371,Người thợ Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-12 19:00:00,117.0,Cô thợ mộc mở lớp học nghề đầu tiên tại Cửa Lạch.,PLUS,available
+FILM372,Người thợ Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-22 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Bến Đá.,PREMIUM,available
+FILM373,Người thợ Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-02 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Dốc Gió.,FREE,available
+FILM374,Người thợ Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-25 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Rạch Dừa.,PLUS,available
+FILM375,Người thợ Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-01 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Đầm Sen.,CINE,available
+FILM376,Người thợ Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-12 19:00:00,100.0,Cô thợ mộc mở lớp học nghề đầu tiên tại Suối Bạc.,PLUS,available
+FILM377,Người thợ Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-29 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Xóm Chài.,PLUS,available
+FILM378,Người thợ Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-30 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Đồi Thông.,CINE,available
+FILM379,Người thợ Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-11 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Cồn Mận.,PLUS,available
+FILM380,Người thợ Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-14 19:00:00,,Cô thợ mộc mở lớp học nghề đầu tiên tại Vịnh Trăng.,PREMIUM,available
+FILM381,Giấc mơ Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-20 19:00:00,104.0,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Bến Mây.,FREE,available
+FILM382,Giấc mơ Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-03 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Xóm Cát.,CINE,available
+FILM383,Giấc mơ Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-16 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Phố Gốm.,PLUS,available
+FILM384,Giấc mơ Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-04 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Đồi Chè.,CINE,available
+FILM385,Giấc mơ Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-08 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Làng Lụa.,FREE,available
+FILM386,Giấc mơ Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-28 19:00:00,81.0,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Bãi Sậy.,FREE,available
+FILM387,Giấc mơ Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-13 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Cồn Xanh.,PREMIUM,available
+FILM388,Giấc mơ Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-02 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Thung Mơ.,PLUS,available
+FILM389,Giấc mơ Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-28 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Đảo Ngọc.,PLUS,available
+FILM390,Giấc mơ Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-27 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Vườn Cau.,PLUS,available
+FILM391,Giấc mơ Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-03 19:00:00,118.0,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Cửa Lạch.,CINE,available
+FILM392,Giấc mơ Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-03 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Bến Đá.,FREE,available
+FILM393,Giấc mơ Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-05 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Dốc Gió.,PREMIUM,available
+FILM394,Giấc mơ Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-06 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Rạch Dừa.,CINE,available
+FILM395,Giấc mơ Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-16 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Đầm Sen.,PLUS,available
+FILM396,Giấc mơ Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-13 19:00:00,85.0,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Suối Bạc.,PLUS,available
+FILM397,Giấc mơ Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-03 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Xóm Chài.,FREE,available
+FILM398,Giấc mơ Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-29 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Đồi Thông.,PREMIUM,available
+FILM399,Giấc mơ Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-02 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Cồn Mận.,CINE,available
+FILM400,Giấc mơ Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-02 19:00:00,,Hai bạn nhỏ dành cả mùa hè để xây thư viện ở Vịnh Trăng.,PLUS,available
+FILM401,Phiên chợ Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-04 19:00:00,85.0,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Bến Mây.,PREMIUM,available
+FILM402,Phiên chợ Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-26 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Xóm Cát.,PREMIUM,available
+FILM403,Phiên chợ Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-28 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Phố Gốm.,PREMIUM,available
+FILM404,Phiên chợ Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-13 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Đồi Chè.,PLUS,available
+FILM405,Phiên chợ Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-12 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Làng Lụa.,PREMIUM,available
+FILM406,Phiên chợ Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-04 19:00:00,98.0,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Bãi Sậy.,PREMIUM,available
+FILM407,Phiên chợ Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-26 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Cồn Xanh.,CINE,available
+FILM408,Phiên chợ Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-02 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Thung Mơ.,PLUS,available
+FILM409,Phiên chợ Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-31 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Đảo Ngọc.,FREE,available
+FILM410,Phiên chợ Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-16 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Vườn Cau.,FREE,available
+FILM411,Phiên chợ Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-10 19:00:00,116.0,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Cửa Lạch.,FREE,available
+FILM412,Phiên chợ Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-15 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Bến Đá.,FREE,available
+FILM413,Phiên chợ Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-04 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Dốc Gió.,PREMIUM,available
+FILM414,Phiên chợ Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-06 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Rạch Dừa.,PLUS,available
+FILM415,Phiên chợ Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-05 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Đầm Sen.,FREE,available
+FILM416,Phiên chợ Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-31 19:00:00,108.0,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Suối Bạc.,FREE,available
+FILM417,Phiên chợ Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-25 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Xóm Chài.,PLUS,available
+FILM418,Phiên chợ Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-01 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Đồi Thông.,PREMIUM,available
+FILM419,Phiên chợ Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-26 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Cồn Mận.,PLUS,available
+FILM420,Phiên chợ Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-18 19:00:00,,Những tiểu thương chuẩn bị phiên chợ cuối năm ở Vịnh Trăng.,CINE,available
+FILM421,Vệt nắng Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-17 19:00:00,110.0,Một nhiếp ảnh gia ghi lại những buổi sớm tại Bến Mây.,CINE,available
+FILM422,Vệt nắng Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-26 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Xóm Cát.,FREE,available
+FILM423,Vệt nắng Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-28 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Phố Gốm.,CINE,available
+FILM424,Vệt nắng Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-02 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Đồi Chè.,PLUS,available
+FILM425,Vệt nắng Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-16 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Làng Lụa.,PLUS,available
+FILM426,Vệt nắng Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-21 19:00:00,96.0,Một nhiếp ảnh gia ghi lại những buổi sớm tại Bãi Sậy.,CINE,available
+FILM427,Vệt nắng Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-27 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Cồn Xanh.,FREE,available
+FILM428,Vệt nắng Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-31 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Thung Mơ.,PLUS,available
+FILM429,Vệt nắng Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-04 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Đảo Ngọc.,PREMIUM,available
+FILM430,Vệt nắng Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-01 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Vườn Cau.,FREE,available
+FILM431,Vệt nắng Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-31 19:00:00,91.0,Một nhiếp ảnh gia ghi lại những buổi sớm tại Cửa Lạch.,PREMIUM,available
+FILM432,Vệt nắng Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-01 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Bến Đá.,CINE,available
+FILM433,Vệt nắng Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-19 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Dốc Gió.,PREMIUM,available
+FILM434,Vệt nắng Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-08 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Rạch Dừa.,CINE,available
+FILM435,Vệt nắng Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-23 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Đầm Sen.,FREE,available
+FILM436,Vệt nắng Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-27 19:00:00,96.0,Một nhiếp ảnh gia ghi lại những buổi sớm tại Suối Bạc.,PLUS,available
+FILM437,Vệt nắng Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-24 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Xóm Chài.,PLUS,available
+FILM438,Vệt nắng Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-02 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Đồi Thông.,CINE,available
+FILM439,Vệt nắng Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-07 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Cồn Mận.,CINE,available
+FILM440,Vệt nắng Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-09 19:00:00,,Một nhiếp ảnh gia ghi lại những buổi sớm tại Vịnh Trăng.,PLUS,available
+FILM441,Mảnh ghép Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-28 19:00:00,106.0,Nhóm tình nguyện ghép lại bức tranh tường ở Bến Mây.,CINE,available
+FILM442,Mảnh ghép Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-01 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Xóm Cát.,PLUS,available
+FILM443,Mảnh ghép Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-22 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Phố Gốm.,FREE,available
+FILM444,Mảnh ghép Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-11 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Đồi Chè.,PREMIUM,available
+FILM445,Mảnh ghép Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-22 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Làng Lụa.,PREMIUM,available
+FILM446,Mảnh ghép Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-22 19:00:00,103.0,Nhóm tình nguyện ghép lại bức tranh tường ở Bãi Sậy.,PLUS,available
+FILM447,Mảnh ghép Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-18 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Cồn Xanh.,FREE,available
+FILM448,Mảnh ghép Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-22 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Thung Mơ.,PREMIUM,available
+FILM449,Mảnh ghép Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-31 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Đảo Ngọc.,CINE,available
+FILM450,Mảnh ghép Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-26 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Vườn Cau.,PREMIUM,available
+FILM451,Mảnh ghép Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-15 19:00:00,90.0,Nhóm tình nguyện ghép lại bức tranh tường ở Cửa Lạch.,FREE,available
+FILM452,Mảnh ghép Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-04 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Bến Đá.,PREMIUM,available
+FILM453,Mảnh ghép Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-09 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Dốc Gió.,FREE,available
+FILM454,Mảnh ghép Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-05 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Rạch Dừa.,PREMIUM,available
+FILM455,Mảnh ghép Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-02 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Đầm Sen.,FREE,available
+FILM456,Mảnh ghép Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-17 19:00:00,107.0,Nhóm tình nguyện ghép lại bức tranh tường ở Suối Bạc.,FREE,available
+FILM457,Mảnh ghép Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-18 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Xóm Chài.,FREE,available
+FILM458,Mảnh ghép Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-04 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Đồi Thông.,FREE,available
+FILM459,Mảnh ghép Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-26 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Cồn Mận.,PLUS,available
+FILM460,Mảnh ghép Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-20 19:00:00,,Nhóm tình nguyện ghép lại bức tranh tường ở Vịnh Trăng.,PLUS,available
+FILM461,Dấu chân Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-11 19:00:00,82.0,Một người kiểm lâm đưa đàn chim bị lạc về Bến Mây.,PREMIUM,available
+FILM462,Dấu chân Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-04 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Xóm Cát.,PLUS,available
+FILM463,Dấu chân Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-16 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Phố Gốm.,PLUS,available
+FILM464,Dấu chân Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-19 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Đồi Chè.,CINE,available
+FILM465,Dấu chân Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-23 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Làng Lụa.,PREMIUM,available
+FILM466,Dấu chân Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-06 19:00:00,89.0,Một người kiểm lâm đưa đàn chim bị lạc về Bãi Sậy.,CINE,available
+FILM467,Dấu chân Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-03 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Cồn Xanh.,PLUS,available
+FILM468,Dấu chân Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-20 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Thung Mơ.,PREMIUM,available
+FILM469,Dấu chân Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-30 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Đảo Ngọc.,CINE,available
+FILM470,Dấu chân Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-18 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Vườn Cau.,CINE,available
+FILM471,Dấu chân Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-13 19:00:00,115.0,Một người kiểm lâm đưa đàn chim bị lạc về Cửa Lạch.,PREMIUM,available
+FILM472,Dấu chân Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-04 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Bến Đá.,CINE,available
+FILM473,Dấu chân Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-15 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Dốc Gió.,PLUS,available
+FILM474,Dấu chân Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-05 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Rạch Dừa.,FREE,available
+FILM475,Dấu chân Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-13 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Đầm Sen.,FREE,available
+FILM476,Dấu chân Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-27 19:00:00,78.0,Một người kiểm lâm đưa đàn chim bị lạc về Suối Bạc.,CINE,available
+FILM477,Dấu chân Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-18 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Xóm Chài.,FREE,available
+FILM478,Dấu chân Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-18 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Đồi Thông.,PREMIUM,available
+FILM479,Dấu chân Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-08 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Cồn Mận.,CINE,available
+FILM480,Dấu chân Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-09 19:00:00,,Một người kiểm lâm đưa đàn chim bị lạc về Vịnh Trăng.,FREE,available
+FILM481,Tiếng hát Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-05 19:00:00,114.0,Một ban hợp ca tập luyện cho đêm hội tại Bến Mây.,PREMIUM,available
+FILM482,Tiếng hát Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-12 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Xóm Cát.,PREMIUM,available
+FILM483,Tiếng hát Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-06 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Phố Gốm.,PLUS,available
+FILM484,Tiếng hát Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-31 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Đồi Chè.,PLUS,available
+FILM485,Tiếng hát Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-23 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Làng Lụa.,CINE,available
+FILM486,Tiếng hát Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-02 19:00:00,101.0,Một ban hợp ca tập luyện cho đêm hội tại Bãi Sậy.,CINE,available
+FILM487,Tiếng hát Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-10 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Cồn Xanh.,PREMIUM,available
+FILM488,Tiếng hát Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-27 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Thung Mơ.,PLUS,available
+FILM489,Tiếng hát Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-05 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Đảo Ngọc.,PLUS,available
+FILM490,Tiếng hát Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-31 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Vườn Cau.,FREE,available
+FILM491,Tiếng hát Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-25 19:00:00,97.0,Một ban hợp ca tập luyện cho đêm hội tại Cửa Lạch.,PREMIUM,available
+FILM492,Tiếng hát Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-12 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Bến Đá.,CINE,available
+FILM493,Tiếng hát Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-10 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Dốc Gió.,CINE,available
+FILM494,Tiếng hát Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-26 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Rạch Dừa.,PLUS,available
+FILM495,Tiếng hát Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-22 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Đầm Sen.,PREMIUM,available
+FILM496,Tiếng hát Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-06 19:00:00,101.0,Một ban hợp ca tập luyện cho đêm hội tại Suối Bạc.,PREMIUM,available
+FILM497,Tiếng hát Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-02 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Xóm Chài.,PREMIUM,available
+FILM498,Tiếng hát Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-24 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Đồi Thông.,PLUS,available
+FILM499,Tiếng hát Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-11 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Cồn Mận.,CINE,available
+FILM500,Tiếng hát Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-01 19:00:00,,Một ban hợp ca tập luyện cho đêm hội tại Vịnh Trăng.,CINE,available
+FILM501,Bản vẽ Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-18 19:00:00,100.0,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Bến Mây.,FREE,available
+FILM502,Bản vẽ Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-06 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Xóm Cát.,PREMIUM,available
+FILM503,Bản vẽ Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-22 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Phố Gốm.,FREE,available
+FILM504,Bản vẽ Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-19 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Đồi Chè.,PREMIUM,available
+FILM505,Bản vẽ Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-02 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Làng Lụa.,PREMIUM,available
+FILM506,Bản vẽ Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-26 19:00:00,81.0,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Bãi Sậy.,FREE,available
+FILM507,Bản vẽ Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-12 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Cồn Xanh.,CINE,available
+FILM508,Bản vẽ Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-21 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Thung Mơ.,PLUS,available
+FILM509,Bản vẽ Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-13 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Đảo Ngọc.,CINE,available
+FILM510,Bản vẽ Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-07 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Vườn Cau.,PREMIUM,available
+FILM511,Bản vẽ Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-04 19:00:00,91.0,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Cửa Lạch.,PLUS,available
+FILM512,Bản vẽ Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-15 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Bến Đá.,FREE,available
+FILM513,Bản vẽ Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-14 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Dốc Gió.,CINE,available
+FILM514,Bản vẽ Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-03 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Rạch Dừa.,CINE,available
+FILM515,Bản vẽ Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-20 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Đầm Sen.,FREE,available
+FILM516,Bản vẽ Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-28 19:00:00,109.0,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Suối Bạc.,PLUS,available
+FILM517,Bản vẽ Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-14 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Xóm Chài.,PREMIUM,available
+FILM518,Bản vẽ Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-24 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Đồi Thông.,FREE,available
+FILM519,Bản vẽ Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-06 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Cồn Mận.,CINE,available
+FILM520,Bản vẽ Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-19 19:00:00,,Đồ án đầu tay của cô kiến trúc sư thay đổi sân chơi ở Vịnh Trăng.,PREMIUM,available
+FILM521,Đường về Bến Mây,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-24 19:00:00,103.0,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Bến Mây.,PLUS,available
+FILM522,Đường về Xóm Cát,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-04 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Xóm Cát.,PREMIUM,available
+FILM523,Đường về Phố Gốm,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-12 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Phố Gốm.,PLUS,available
+FILM524,Đường về Đồi Chè,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-03 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Đồi Chè.,PLUS,available
+FILM525,Đường về Làng Lụa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-11 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Làng Lụa.,CINE,available
+FILM526,Đường về Bãi Sậy,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-18 19:00:00,106.0,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Bãi Sậy.,CINE,available
+FILM527,Đường về Cồn Xanh,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-28 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Cồn Xanh.,CINE,available
+FILM528,Đường về Thung Mơ,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-21 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Thung Mơ.,FREE,available
+FILM529,Đường về Đảo Ngọc,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-14 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Đảo Ngọc.,PREMIUM,available
+FILM530,Đường về Vườn Cau,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-22 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Vườn Cau.,FREE,available
+FILM531,Đường về Cửa Lạch,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-21 19:00:00,118.0,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Cửa Lạch.,PLUS,available
+FILM532,Đường về Bến Đá,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-17 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Bến Đá.,PLUS,available
+FILM533,Đường về Dốc Gió,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-26 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Dốc Gió.,PLUS,available
+FILM534,Đường về Rạch Dừa,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-13 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Rạch Dừa.,PREMIUM,available
+FILM535,Đường về Đầm Sen,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-07-22 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Đầm Sen.,PREMIUM,available
+FILM536,Đường về Suối Bạc,movie,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-25 19:00:00,87.0,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Suối Bạc.,PLUS,available
+FILM537,Đường về Xóm Chài,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-12 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Xóm Chài.,PLUS,available
+FILM538,Đường về Đồi Thông,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-11 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Đồi Thông.,PREMIUM,available
+FILM539,Đường về Cồn Mận,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-08-06 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Cồn Mận.,FREE,available
+FILM540,Đường về Vịnh Trăng,series,Chính kịch,Đời thường,vi,Việt Nam,P,2026-09-03 19:00:00,,Chuyến trở về sau nhiều năm xa quê đưa hai cha con tới Vịnh Trăng.,FREE,available
